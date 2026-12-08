@@ -7,7 +7,7 @@ Add the package to `package.json`:
 ```json
 {
   "devDependencies": {
-    "@the-board-foundation/milaboard-design": "file:../milaboard-design"
+    "@the-open-board-foundation/milaboard-design": "file:../milaboard-design"
   }
 }
 ```
@@ -19,14 +19,14 @@ Or install from a Git repository URL when hosted remotely.
 Import the combined stylesheet once in your app entry:
 
 ```ts
-import '@the-board-foundation/milaboard-design';
+import '@the-open-board-foundation/milaboard-design';
 ```
 
 Or import only the tokens if your app uses Tailwind or custom component classes:
 
 ```css
-@import '@the-board-foundation/milaboard-design/fonts.css';
-@import '@the-board-foundation/milaboard-design/tokens.css';
+@import '@the-open-board-foundation/milaboard-design/fonts.css';
+@import '@the-open-board-foundation/milaboard-design/tokens.css';
 ```
 
 Toggle dark mode by adding `.dark` or `data-theme="dark"` on `<html>`. If neither `.light` nor `.dark` is set, tokens follow `prefers-color-scheme: dark`.
@@ -56,8 +56,8 @@ bun run build:react
 ```
 
 ```tsx
-import '@the-board-foundation/milaboard-design';
-import { Button, Field, Input } from '@the-board-foundation/milaboard-design/react';
+import '@the-open-board-foundation/milaboard-design';
+import { Button, Field, Input } from '@the-open-board-foundation/milaboard-design/react';
 
 function Example() {
   return (

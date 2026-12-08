@@ -86,16 +86,16 @@ function ExampleFrame({ children, code }: { children: ReactNode; code: string })
 }
 
 function formatReactImport(exportsList: string[]): string {
-  const single = `import { ${exportsList.join(', ')} } from '@the-board-foundation/milaboard-design/react';`;
+  const single = `import { ${exportsList.join(', ')} } from '@the-open-board-foundation/milaboard-design/react';`;
   if (exportsList.length <= 3 && single.length <= 76) return single;
-  return `import {\n${exportsList.map(name => `  ${name},`).join('\n')}\n} from '@the-board-foundation/milaboard-design/react';`;
+  return `import {\n${exportsList.map(name => `  ${name},`).join('\n')}\n} from '@the-open-board-foundation/milaboard-design/react';`;
 }
 
 function InstallBlock({ component }: { component: ComponentEntry }) {
   const hasCss = Boolean(component.cssExample);
   const [tab, setTab] = useState<'react' | 'css'>('react');
-  const reactCode = `import '@the-board-foundation/milaboard-design';\n${formatReactImport(component.exports)}`;
-  const cssCode = `import '@the-board-foundation/milaboard-design';\n\n${component.cssExample || ''}`.trim();
+  const reactCode = `import '@the-open-board-foundation/milaboard-design';\n${formatReactImport(component.exports)}`;
+  const cssCode = `import '@the-open-board-foundation/milaboard-design';\n\n${component.cssExample || ''}`.trim();
   const activeCode = tab === 'css' && hasCss ? cssCode : reactCode;
 
   return (
@@ -357,7 +357,7 @@ function ComponentDocPage({ component, root }: { component: ComponentEntry; root
   );
 }
 
-const importStyles = `import '@the-board-foundation/milaboard-design';`;
+const importStyles = `import '@the-open-board-foundation/milaboard-design';`;
 
 export function Documentation({ page, root }: { page: string; root: string }) {
   const component = componentCatalog.find(item => item.slug === page);
@@ -394,7 +394,7 @@ export function Documentation({ page, root }: { page: string; root: string }) {
             })}
           </div>
           <h2>Design principles</h2>
-          <p>Keep surfaces calm, use clear labels, and reserve the orange accent for the primary action. See the <a href="https://github.com/The-Board-Foundation/milaboard-design/blob/main/docs/guidelines.md">visual guidelines</a> for the full set of rules.</p>
+          <p>Keep surfaces calm, use clear labels, and reserve the orange accent for the primary action. See the <a href="https://github.com/The-Open-Board-Foundation/milaboard-design/blob/main/docs/guidelines.md">visual guidelines</a> for the full set of rules.</p>
         </Page>
       );
     case 'installation':
@@ -402,15 +402,15 @@ export function Documentation({ page, root }: { page: string; root: string }) {
         <Page group="Get started" title="Installation" description="Add the shared styles and components to your project.">
           <h2>Install the package</h2>
           <p>For a sibling repository, add this dependency to your package.json:</p>
-          <CodeBlock code={`"@the-board-foundation/milaboard-design": "file:../milaboard-design"`} language="json" />
+          <CodeBlock code={`"@the-open-board-foundation/milaboard-design": "file:../milaboard-design"`} language="json" />
           <p>Build the React entry in the design repository before using it from a React project.</p>
           <CodeBlock code={`bun install\nbun run build:react`} language="bash" />
           <h2>Import the styles</h2>
           <p>Import the combined stylesheet once in your app entry.</p>
           <CodeBlock code={importStyles} language="tsx" />
           <h2>Use a component</h2>
-          <CodeBlock code={`import { Button } from '@the-board-foundation/milaboard-design/react';\n\n<Button variant="primary">Save changes</Button>`} language="tsx" />
-          <p>The React entry requires React 18 or 19, and React DOM when using portal overlays such as Modal, Drawer, MediaViewer, Popover, Tooltip, Toast, ContextMenu, and floating SearchPalette. The CSS also works without React. For extension and Shadow DOM setup, see the <a href="https://github.com/The-Board-Foundation/milaboard-design/blob/main/docs/usage.md">usage guide</a>.</p>
+          <CodeBlock code={`import { Button } from '@the-open-board-foundation/milaboard-design/react';\n\n<Button variant="primary">Save changes</Button>`} language="tsx" />
+          <p>The React entry requires React 18 or 19, and React DOM when using portal overlays such as Modal, Drawer, MediaViewer, Popover, Tooltip, Toast, ContextMenu, and floating SearchPalette. The CSS also works without React. For extension and Shadow DOM setup, see the <a href="https://github.com/The-Open-Board-Foundation/milaboard-design/blob/main/docs/usage.md">usage guide</a>.</p>
         </Page>
       );
     default:

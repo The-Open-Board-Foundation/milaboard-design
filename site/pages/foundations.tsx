@@ -384,7 +384,7 @@ function OverviewPage({ root }: { root: string }) {
       </div>
       <h2>Use the tokens</h2>
       <p>Import the tokens on their own, or with the full stylesheet.</p>
-      <CodeBlock code={`import '@the-board-foundation/milaboard-design/tokens.css';\n\n.panel {\n  background: var(--mila-surface);\n  border: 1px solid var(--mila-divider);\n  border-radius: var(--mila-radius-xl);\n  color: var(--mila-text-primary);\n}`} language="css" />
+      <CodeBlock code={`import '@the-open-board-foundation/milaboard-design/tokens.css';\n\n.panel {\n  background: var(--mila-surface);\n  border: 1px solid var(--mila-divider);\n  border-radius: var(--mila-radius-xl);\n  color: var(--mila-text-primary);\n}`} language="css" />
       <p>Prefer a semantic token, such as <code>--mila-surface</code>, to a base token or a hex value. Semantic tokens change with the theme. Hex values do not.</p>
     </Page>
   );

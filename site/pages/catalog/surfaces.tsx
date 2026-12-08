@@ -455,7 +455,7 @@ export const surfaceEntries: ComponentEntry[] = [
     Demo: BreadcrumbDemo,
     usageCode: `<Breadcrumb\n  items={[\n    { id: 'home', label: 'Home', color: '#4a5568' },\n    { id: 'design', label: 'Design', color: '#5882f8' },\n  ]}\n  onSelect={(item) => openBoard(item.id)}\n/>`,
     code: `import { useState } from 'react';
-import { Breadcrumb, Button, type BreadcrumbItem } from '@the-board-foundation/milaboard-design/react';
+import { Breadcrumb, Button, type BreadcrumbItem } from '@the-open-board-foundation/milaboard-design/react';
 
 const TRAIL: BreadcrumbItem[] = [
   { id: 'home', label: 'Home', color: '#4a5568' },
@@ -510,7 +510,7 @@ import {
   CardFooter,
   CardHeader,
   ColorSwatchCard,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CardExample() {
   const [selected, setSelected] = useState(true);
@@ -566,7 +566,7 @@ export default function CardExample() {
     Demo: ChoiceCardDemo,
     usageCode: `<ChoiceCard\n  selected={theme === 'light'}\n  label="Light"\n  onClick={() => setTheme('light')}\n  preview={<span>Light theme preview</span>}\n/>`,
     code: `import { useState } from 'react';
-import { ChoiceCard } from '@the-board-foundation/milaboard-design/react';
+import { ChoiceCard } from '@the-open-board-foundation/milaboard-design/react';
 
 const THEMES = [
   { id: 'light', label: 'Light', bg: '#ffffff', line: '#cfd4da' },
@@ -634,7 +634,7 @@ export default function ChoiceCardExample() {
     Demo: CollapsibleDemo,
     usageCode: `<Switch checked={open} onCheckedChange={setOpen} label="Require password" />\n<Collapsible open={open}>\n  <PasswordInput placeholder="Enter a password" tabIndex={open ? 0 : -1} />\n</Collapsible>`,
     code: `import { useState } from 'react';
-import { Collapsible, PasswordInput, PreferenceRow } from '@the-board-foundation/milaboard-design/react';
+import { Collapsible, PasswordInput, PreferenceRow } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CollapsibleExample() {
   const [open, setOpen] = useState(false);
@@ -673,7 +673,7 @@ export default function CollapsibleExample() {
     galleryPreview: <div className="mila-divider-label css-divider">or</div>,
     Demo: DividerDemo,
     usageCode: `<Divider />\n<Divider label="or" />\n<Divider orientation="vertical" />`,
-    code: `import { Divider } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Divider } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function DividerExample() {
   return (
@@ -712,7 +712,7 @@ export default function DividerExample() {
     ),
     Demo: EmptyStateDemo,
     usageCode: `<EmptyState\n  title="Something went wrong"\n  description="Your saved work is safe."\n  details={error.message}\n  actions={<Button variant="primary">Reload</Button>}\n/>`,
-    code: `import { Button, EmptyState } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Button, EmptyState } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function EmptyStateExample() {
   return (
@@ -761,7 +761,7 @@ export default function EmptyStateExample() {
   PanelFooter,
   PanelHeader,
   PanelSection,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function PanelExample() {
   return (
@@ -803,7 +803,7 @@ export default function PanelExample() {
     Demo: RowDemo,
     usageCode: `<Row selected leading={<BoardTile color="#f4511c" />} trailing="14 items">\n  Home\n</Row>`,
     code: `import { useState } from 'react';
-import { BoardTile, Row } from '@the-board-foundation/milaboard-design/react';
+import { BoardTile, Row } from '@the-open-board-foundation/milaboard-design/react';
 
 const BOARDS = [
   { id: 'home', label: 'Home', color: '#f4511c', count: '14 items' },
@@ -864,7 +864,7 @@ export default function RowExample() {
     Demo: ScrollbarDemo,
     usageCode: `<CanvasScrollbars\n  transform={transform}\n  documentSize={documentSize}\n  viewportSize={viewportSize}\n  onPanBy={(dx, dy) => panBy(dx, dy)}\n/>`,
     code: `import { useState } from 'react';
-import { CanvasScrollbars } from '@the-board-foundation/milaboard-design/react';
+import { CanvasScrollbars } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CanvasScrollbarsExample() {
   const [offset, setOffset] = useState({ x: -80, y: -40 });
@@ -916,7 +916,7 @@ export default function CanvasScrollbarsExample() {
     Demo: SegmentedDemo,
     usageCode: `<SegmentedControl\n  ariaLabel="Destination"\n  value={view}\n  onValueChange={setView}\n  options={[\n    { value: 'unsorted', label: 'Unsorted' },\n    { value: 'canvas', label: 'Canvas' },\n  ]}\n/>`,
     code: `import { useState } from 'react';
-import { SegmentedControl } from '@the-board-foundation/milaboard-design/react';
+import { SegmentedControl } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SegmentedControlExample() {
   const [view, setView] = useState('unsorted');
@@ -971,7 +971,7 @@ import {
   PreferenceRow,
   Select,
   SettingRow,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SettingRowExample() {
   const [currency, setCurrency] = useState('USD');
@@ -1025,7 +1025,7 @@ export default function SettingRowExample() {
     Demo: NavListDemo,
     usageCode: `<NavList aria-label="Settings">\n  <NavListGroup label="Settings">\n    <NavListItem href="/settings/account" current>Account</NavListItem>\n    <NavListItem href="/settings/appearance">Appearance</NavListItem>\n  </NavListGroup>\n</NavList>`,
     code: `import { useState } from 'react';
-import { NavList, NavListGroup, NavListItem } from '@the-board-foundation/milaboard-design/react';
+import { NavList, NavListGroup, NavListItem } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function NavListExample() {
   const [current, setCurrent] = useState('boards');
@@ -1053,7 +1053,7 @@ export default function NavListExample() {
         description: 'useScrollSpy returns the id of the section at the top of a scroll container, so the list marks the section in view.',
         Demo: NavListScrollSpyDemo,
         code: `import { useRef } from 'react';
-import { NavList, NavListItem, useScrollSpy } from '@the-board-foundation/milaboard-design/react';
+import { NavList, NavListItem, useScrollSpy } from '@the-open-board-foundation/milaboard-design/react';
 
 const SECTIONS = [['general', 'General'], ['canvas', 'Canvas'], ['notes', 'Notes']] as const;
 
@@ -1102,7 +1102,7 @@ export default function ShortcutSections() {
     ),
     Demo: TabsDemo,
     usageCode: `<Tabs defaultValue="boards">\n  <TabList>\n    <Tab value="boards">Boards</Tab>\n    <Tab value="activity">Activity</Tab>\n  </TabList>\n  <TabPanel value="boards">...</TabPanel>\n  <TabPanel value="activity">...</TabPanel>\n</Tabs>`,
-    code: `import { Tab, TabList, TabPanel, Tabs } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Tab, TabList, TabPanel, Tabs } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function TabsExample() {
   return (
@@ -1132,7 +1132,7 @@ export default function TabsExample() {
         id: 'vertical-tabs',
         title: 'Vertical orientation',
         Demo: TabsVerticalDemo,
-        code: `import { Tab, TabList, TabPanel, Tabs } from '@the-board-foundation/milaboard-design/react';
+        code: `import { Tab, TabList, TabPanel, Tabs } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function VerticalTabsExample() {
   return (
@@ -1190,7 +1190,7 @@ import {
   ToolbarAction,
   ToolbarButton,
   ToolbarDivider,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ToolbarExample() {
   const [tool, setTool] = useState('pen');
@@ -1266,7 +1266,7 @@ import {
   TopBar,
   TopBarButton,
   type BreadcrumbItem,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 const CRUMBS: BreadcrumbItem[] = [
   { id: 'home', label: 'Home', color: '#4a5568' },

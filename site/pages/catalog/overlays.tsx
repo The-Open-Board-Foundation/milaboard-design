@@ -490,7 +490,7 @@ export const overlayEntries: ComponentEntry[] = [
     Demo: AccountMenuDemo,
     usageCode: `<AccountMenu\n  name="Ava Lin"\n  email="ava@milaboard.org"\n  actions={[{ label: 'Settings', onClick: openSettings }]}\n  onUploadPhoto={handleUpload}\n/>`,
     code: `import { useState } from 'react';
-import { AccountMenu } from '@the-board-foundation/milaboard-design/react';
+import { AccountMenu } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function AccountMenuExample() {
   const [hasPhoto, setHasPhoto] = useState(false);
@@ -547,7 +547,7 @@ export default function AccountMenuExample() {
     ),
     Demo: AvatarDemo,
     usageCode: `<Avatar name="Ava Lin" src={avatarUrl} size="md" />\n<Avatar name="Studio Team" color="var(--mila-tool-green)" size="lg" />`,
-    code: `import { Avatar } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Avatar } from '@the-open-board-foundation/milaboard-design/react';
 
 const AVATAR_SRC =
   "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='20' fill='%235882f8'/><circle cx='20' cy='15' r='6.5' fill='%23ffffff'/><path d='M9 34c1.6-6.2 5.8-9.5 11-9.5s9.4 3.3 11 9.5' fill='%23ffffff'/></svg>";
@@ -590,7 +590,7 @@ export default function AvatarExample() {
     ),
     Demo: BadgeDemo,
     usageCode: `<Badge>Draft</Badge>\n<Badge variant="accent">New</Badge>\n<Badge variant="ok">Active</Badge>\n<Badge variant="warn">Pending</Badge>\n<Badge variant="err">Failed</Badge>`,
-    code: `import { Badge } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Badge } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function BadgeExample() {
   return (
@@ -622,7 +622,7 @@ export default function BadgeExample() {
     Demo: BannerDemo,
     usageCode: `<Banner variant="ok">Your changes have been saved.</Banner>\n<Banner variant="bar" actions={<Button variant="link">Retry</Button>}>Unsaved changes.</Banner>`,
     code: `import { useState } from 'react';
-import { Banner, Button } from '@the-board-foundation/milaboard-design/react';
+import { Banner, Button } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function BannerExample() {
   const [showBar, setShowBar] = useState(true);
@@ -679,7 +679,7 @@ export default function BannerExample() {
     Demo: ChipDemo,
     usageCode: `<Chip color="#f4511c" onRemove={handleRemove}>Urgent</Chip>`,
     code: `import { useState } from 'react';
-import { Button, Chip } from '@the-board-foundation/milaboard-design/react';
+import { Button, Chip } from '@the-open-board-foundation/milaboard-design/react';
 
 const INITIAL_TAGS = [
   { id: '1', label: 'Urgent', color: '#f4511c' },
@@ -743,7 +743,7 @@ import {
   MenuItem,
   MenuSeparator,
   MenuSubmenu,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ContextMenuExample() {
   const [locked, setLocked] = useState(false);
@@ -811,7 +811,7 @@ import {
   DrawerBody,
   DrawerFooter,
   DrawerHeader,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function DrawerExample() {
   const [open, setOpen] = useState(false);
@@ -857,7 +857,7 @@ export default function DrawerExample() {
     ),
     Demo: KbdDemo,
     usageCode: `<Kbd>Ctrl</Kbd>\n<ShortcutHint keys={['Z', 'or', 'Ctrl', '+']} />`,
-    code: `import { Kbd, ShortcutHint } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Kbd, ShortcutHint } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function KbdExample() {
   return (
@@ -915,7 +915,7 @@ export default function KbdExample() {
     Demo: MediaViewerDemo,
     usageCode: `<MediaViewer\n  open={open}\n  onClose={() => setOpen(false)}\n  src={url}\n  alt={title}\n  canNavigate\n  onNavigate={step}\n/>`,
     code: `import { useState } from 'react';
-import { Button, MediaViewer } from '@the-board-foundation/milaboard-design/react';
+import { Button, MediaViewer } from '@the-open-board-foundation/milaboard-design/react';
 
 const SLIDES = [
   { title: 'Board layout', caption: 'Card grid overview', color: '#5882f8' },
@@ -999,7 +999,7 @@ import {
   ModalBody,
   ModalFooter,
   ModalHeader,
-} from '@the-board-foundation/milaboard-design/react';
+} from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ModalExample() {
   const [open, setOpen] = useState(false);
@@ -1052,7 +1052,7 @@ export default function ModalExample() {
     Demo: PopoverDemo,
     usageCode: `<Popover open={open} onClose={() => setOpen(false)} anchorRef={triggerRef} caret>\n  <div className="mila-section">Popover content</div>\n</Popover>`,
     code: `import { useRef, useState } from 'react';
-import { Button, Popover } from '@the-board-foundation/milaboard-design/react';
+import { Button, Popover } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function PopoverExample() {
   const [open, setOpen] = useState(false);
@@ -1108,7 +1108,7 @@ export default function PopoverExample() {
     Demo: ProgressDemo,
     usageCode: `<Progress value={64} label="Upload progress" />\n<UploadQueue items={uploads} onRetry={retryUpload} onCancel={cancelUpload} />`,
     code: `import { useState } from 'react';
-import { Button, Progress, UploadQueue, type UploadQueueItem } from '@the-board-foundation/milaboard-design/react';
+import { Button, Progress, UploadQueue, type UploadQueueItem } from '@the-open-board-foundation/milaboard-design/react';
 
 const INITIAL_UPLOADS: UploadQueueItem[] = [
   { id: '1', name: 'wireframe-v2.png', status: 'uploading', progress: 64 },
@@ -1186,7 +1186,7 @@ export default function ProgressExample() {
     Demo: SearchPaletteDemo,
     usageCode: `<SearchPalette\n  inline\n  query={query}\n  onQueryChange={setQuery}\n  groups={groups}\n  onSelect={(group, match) => openResult(group, match)}\n/>`,
     code: `import { useState } from 'react';
-import { SearchPalette, type SearchGroup } from '@the-board-foundation/milaboard-design/react';
+import { SearchPalette, type SearchGroup } from '@the-open-board-foundation/milaboard-design/react';
 
 const GROUPS: SearchGroup[] = [
   {
@@ -1264,7 +1264,7 @@ export default function SearchPaletteExample() {
     ),
     Demo: SpinnerDemo,
     usageCode: `<Spinner size="md" label="Loading boards" />\n<Button disabled><Spinner size="sm" /> Saving...</Button>`,
-    code: `import { Button, Spinner } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Button, Spinner } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SpinnerExample() {
   return (
@@ -1305,7 +1305,7 @@ export default function SpinnerExample() {
     Demo: ToastDemo,
     usageCode: `<Toast open={open} message="Saved to Home." copyValue={url} onDismiss={() => setOpen(false)} />`,
     code: `import { useState } from 'react';
-import { Button, Toast } from '@the-board-foundation/milaboard-design/react';
+import { Button, Toast } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ToastExample() {
   const [open, setOpen] = useState(false);
@@ -1353,7 +1353,7 @@ export default function ToastExample() {
     galleryPreview: <span className="mila-tooltip gallery-tooltip">Search all boards</span>,
     Demo: TooltipDemo,
     usageCode: `<Tooltip content="Search all boards (Ctrl + F)">\n  <Button>Search</Button>\n</Tooltip>`,
-    code: `import { Button, Tooltip } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Button, Tooltip } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function TooltipExample() {
   return (

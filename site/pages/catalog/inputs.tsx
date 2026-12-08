@@ -336,7 +336,7 @@ export const inputEntries: ComponentEntry[] = [
     ),
     Demo: ButtonDemo,
     usageCode: `<Button variant="primary">Save changes</Button>\n<Button>Cancel</Button>\n<Button variant="ghost">More options</Button>\n<Button variant="danger">Delete</Button>\n<Button variant="link">Learn more</Button>`,
-    code: `import { Button } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Button } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ButtonExample() {
   return (
@@ -357,7 +357,7 @@ export default function ButtonExample() {
         id: 'sizes-and-disabled',
         title: 'Sizes, full width, and disabled state',
         Demo: ButtonSizesDemo,
-        code: `import { Button } from '@the-board-foundation/milaboard-design/react';
+        code: `import { Button } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ButtonSizesExample() {
   return (
@@ -403,7 +403,7 @@ export default function ButtonSizesExample() {
     Demo: CalendarDemo,
     usageCode: `<Calendar selectedDate={date} onSelect={setDate} />\n<TimeFields value={time} onChange={setTime} onClear={() => setTime('')} />`,
     code: `import { useState } from 'react';
-import { Calendar, Switch, TimeFields } from '@the-board-foundation/milaboard-design/react';
+import { Calendar, Switch, TimeFields } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CalendarExample() {
   const [date, setDate] = useState('2026-11-18');
@@ -445,7 +445,7 @@ export default function CalendarExample() {
         description: 'Hide year buttons and disable days before today.',
         Demo: CalendarCompactDemo,
         code: `import { useState } from 'react';
-import { Calendar } from '@the-board-foundation/milaboard-design/react';
+import { Calendar } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CompactCalendarExample() {
   const [date, setDate] = useState('2026-11-20');
@@ -490,7 +490,7 @@ export default function CompactCalendarExample() {
     Demo: CheckboxDemo,
     usageCode: `<Checkbox checked={keepContent} onCheckedChange={setKeepContent} label="Keep example content" />`,
     code: `import { useState } from 'react';
-import { Checkbox } from '@the-board-foundation/milaboard-design/react';
+import { Checkbox } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CheckboxExample() {
   const [keepContent, setKeepContent] = useState(true);
@@ -553,7 +553,7 @@ export default function CheckboxExample() {
     Demo: ColorPickerDemo,
     usageCode: `<ColorPicker\n  mode="fill"\n  value={color}\n  onChange={setColor}\n  suggestedColors={['#e8f5e9', '#fff3e0']}\n/>\n<TextMarkPalette textColor={textColor} highlight={highlight} onTextColor={setTextColor} onHighlight={setHighlight} />`,
     code: `import { useState } from 'react';
-import { Button, ColorPicker } from '@the-board-foundation/milaboard-design/react';
+import { Button, ColorPicker } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function ColorPickerExample() {
   const [mode, setMode] = useState<'fill' | 'accent'>('fill');
@@ -589,7 +589,7 @@ export default function ColorPickerExample() {
         description: 'Pick foreground ink and background highlight colors for rich-text notes.',
         Demo: TextMarkPaletteDemo,
         code: `import { useState } from 'react';
-import { TextMarkPalette } from '@the-board-foundation/milaboard-design/react';
+import { TextMarkPalette } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function TextHighlightPaletteExample() {
   const [textColor, setTextColor] = useState<string | null>('blue');
@@ -616,7 +616,7 @@ export default function TextHighlightPaletteExample() {
         description: 'Use variant="table" for compact lettered tiles inside table menus.',
         Demo: TextMarkTableDemo,
         code: `import { useState } from 'react';
-import { TextMarkPalette } from '@the-board-foundation/milaboard-design/react';
+import { TextMarkPalette } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function TableCellMarksExample() {
   const [textColor, setTextColor] = useState<string | null>('orange');
@@ -663,7 +663,7 @@ export default function TableCellMarksExample() {
     ),
     Demo: CopyFieldDemo,
     usageCode: `<CopyField value="https://milaboard.org/publish/board-123" />\n<CopyButton text="https://milaboard.org/publish/board-123" />`,
-    code: `import { CopyButton, CopyField } from '@the-board-foundation/milaboard-design/react';
+    code: `import { CopyButton, CopyField } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function CopyFieldExample() {
   const url = 'https://milaboard.org/publish/board-123';
@@ -705,7 +705,7 @@ export default function CopyFieldExample() {
     Demo: DropzoneDemo,
     usageCode: `<Dropzone accept="image/*" onFiles={(files) => uploadFiles(files)} />`,
     code: `import { useState } from 'react';
-import { Dropzone } from '@the-board-foundation/milaboard-design/react';
+import { Dropzone } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function DropzoneExample() {
   const [files, setFiles] = useState<string[]>([]);
@@ -768,7 +768,7 @@ export default function DropzoneExample() {
     Demo: EmojiPickerDemo,
     usageCode: `<EmojiPicker selectedEmoji={emoji} onSelect={setEmoji} />`,
     code: `import { useState } from 'react';
-import { EmojiPicker } from '@the-board-foundation/milaboard-design/react';
+import { EmojiPicker } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function EmojiPickerExample() {
   const [selected, setSelected] = useState<string | null>('🎨');
@@ -808,7 +808,7 @@ export default function EmojiPickerExample() {
     Demo: FieldDemo,
     usageCode: `<Field label="Board name" htmlFor="board" hint="Visible to members." error={error} required>\n  <Input id="board" />\n</Field>`,
     code: `import { useState } from 'react';
-import { Field, Input } from '@the-board-foundation/milaboard-design/react';
+import { Field, Input } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function FieldExample() {
   const [value, setValue] = useState('');
@@ -855,7 +855,7 @@ export default function FieldExample() {
     galleryPreview: <span className="mila-input gallery-input">Board name</span>,
     Demo: InputDemo,
     usageCode: `<Field label="Board name" htmlFor="board-name">\n  <Input id="board-name" placeholder="My board" />\n</Field>\n<PasswordInput placeholder="Password" />`,
-    code: `import { Field, Input, PasswordInput } from '@the-board-foundation/milaboard-design/react';
+    code: `import { Field, Input, PasswordInput } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function InputExample() {
   return (
@@ -895,7 +895,7 @@ export default function InputExample() {
     Demo: SelectDemo,
     usageCode: `<Field label="Visibility" htmlFor="visibility">\n  <Select id="visibility" defaultValue="private">\n    <option value="private">Private</option>\n    <option value="shared">Shared</option>\n  </Select>\n</Field>`,
     code: `import { useState } from 'react';
-import { Field, Select } from '@the-board-foundation/milaboard-design/react';
+import { Field, Select } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SelectExample() {
   const [visibility, setVisibility] = useState('private');
@@ -945,7 +945,7 @@ export default function SelectExample() {
     Demo: SliderDemo,
     usageCode: `<Slider ariaLabel="Zoom" value={zoom} min={40} max={160} step={5} centerDetent={100} onValueChange={setZoom} />`,
     code: `import { useState } from 'react';
-import { Button, Slider } from '@the-board-foundation/milaboard-design/react';
+import { Button, Slider } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SliderExample() {
   const [zoom, setZoom] = useState(100);
@@ -1002,7 +1002,7 @@ export default function SliderExample() {
     Demo: SwitchDemo,
     usageCode: `<Switch checked={enabled} onCheckedChange={setEnabled} variant="success" label="Enable read-only link" />`,
     code: `import { useState } from 'react';
-import { Switch } from '@the-board-foundation/milaboard-design/react';
+import { Switch } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SwitchExample() {
   const [enabled, setEnabled] = useState(true);
@@ -1024,7 +1024,7 @@ export default function SwitchExample() {
         title: 'Sizes, disabled state, and passive indicator',
         Demo: SwitchVariantsDemo,
         code: `import { useState } from 'react';
-import { Switch, ToggleIndicator } from '@the-board-foundation/milaboard-design/react';
+import { Switch, ToggleIndicator } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function SwitchVariantsExample() {
   const [alerts, setAlerts] = useState(false);
@@ -1069,7 +1069,7 @@ export default function SwitchVariantsExample() {
     Demo: TextareaDemo,
     usageCode: `<Textarea rows={3} placeholder="Description" />\n<AutoResizingTextarea value={note} onChange={(e) => setNote(e.target.value)} />`,
     code: `import { useState } from 'react';
-import { AutoResizingTextarea, Field, Textarea } from '@the-board-foundation/milaboard-design/react';
+import { AutoResizingTextarea, Field, Textarea } from '@the-open-board-foundation/milaboard-design/react';
 
 export default function TextareaExample() {
   const [note, setNote] = useState('First line of a note.');

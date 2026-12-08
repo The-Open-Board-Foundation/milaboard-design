@@ -107,7 +107,7 @@ function App() {
         <nav className="top-nav" aria-label="Main navigation"><a className="top-btn" href={`${root}docs/introduction/`} aria-current={page !== 'home' ? 'page' : undefined}>Docs</a></nav>
         <button type="button" className="top-btn top-search" aria-label="Search documentation" aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} onClick={openSearch}><span className="top-search-label"><SearchIcon /><span className="top-search-text">Search docs</span></span><kbd><span>{isMac ? '⌘' : 'Ctrl'}</span><span>K</span></kbd></button>
         <span className="top-sep" aria-hidden="true" />
-        <a className="top-btn top-icon-btn" href="https://github.com/The-Board-Foundation/milaboard-design" target="_blank" rel="noreferrer" aria-label="GitHub repository"><GitHubIcon /></a>
+        <a className="top-btn top-icon-btn" href="https://github.com/The-Open-Board-Foundation/milaboard-design" target="_blank" rel="noreferrer" aria-label="GitHub repository"><GitHubIcon /></a>
         <button type="button" className="top-btn top-icon-btn" title={`Theme: ${themeNames[theme]}`} aria-label={`Theme: ${themeNames[theme]}. Switch to ${themeNames[themeOrder[(themeOrder.indexOf(theme) + 1) % themeOrder.length]]}.`} onClick={() => changeTheme(themeOrder[(themeOrder.indexOf(theme) + 1) % themeOrder.length])}>{theme === 'light' ? <SunIcon /> : theme === 'dark' ? <MoonIcon /> : <SystemIcon />}</button>
       </div>
     </div></header>
