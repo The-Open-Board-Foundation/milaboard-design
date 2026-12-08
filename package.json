@@ -5,7 +5,7 @@
   "description": "Shared design tokens, styles, and React components for Milaboard.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/The-Open-Board-Foundation/milaboard-design.git"
+    "url": "git+https://github.com/The-Open-Board-Foundation/milaboard-design.git"
   },
   "publishConfig": {
     "access": "public"
